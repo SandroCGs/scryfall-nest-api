@@ -1,6 +1,7 @@
 import { Module } from '@nestjs/common';
 import { ConfigModule } from '@nestjs/config';
 import { TypeOrmModule } from '@nestjs/typeorm';
+import { ScryfallModule } from './scryfall/scryfall.module';
 
 @Module({
   imports: [
@@ -17,8 +18,8 @@ import { TypeOrmModule } from '@nestjs/typeorm';
       entities: [],
       synchronize: true,
     }),
+    ScryfallModule,
   ],
-
   controllers: [],
   providers: [],
 })
